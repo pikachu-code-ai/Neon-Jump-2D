@@ -368,7 +368,6 @@
       box-shadow: 0 0 14px rgba(0, 243, 255, 0.45);
     }
 
-    /* Boss Button Crimson/Gold Styling */
     .world-btn-boss {
       background: rgba(255, 0, 85, 0.1);
       border-color: rgba(255, 0, 85, 0.45);
@@ -388,7 +387,6 @@
       box-shadow: 0 0 16px rgba(255, 0, 85, 0.55), 0 0 8px rgba(255, 215, 0, 0.4);
     }
 
-    /* Endless Button Gold Styling */
     .world-btn-gold {
       width: 100%;
       background: rgba(255, 215, 0, 0.08);
@@ -609,7 +607,7 @@
             <button type="button" class="world-btn active" data-world="1-1">1-1<br><span style="font-size:8.5px; opacity:0.85;">BOULEVARD</span></button>
             <button type="button" class="world-btn" data-world="1-2">1-2<br><span style="font-size:8.5px; opacity:0.85;">VIADUCT</span></button>
             <button type="button" class="world-btn" data-world="1-3">1-3<br><span style="font-size:8.5px; opacity:0.85;">SKY-GRID</span></button>
-            <button type="button" class="world-btn world-btn-boss" data-world="1-4">1-4 BOSS<br><span style="font-size:8.5px; opacity:0.9;">CITADEL</span></button>
+            <button type="button" class="world-btn world-btn-boss" data-world="1-4">1-4 BOSS<br><span style="font-size:8.5px; opacity:0.9;">FORTRESS</span></button>
           </div>
         </div>
 
@@ -620,10 +618,10 @@
             <span style="color: #94a3b8;">CRYO-ICE CORE</span>
           </div>
           <div class="stage-row-grid">
-            <button type="button" class="world-btn" data-world="2-1">2-1<br><span style="font-size:8.5px; opacity:0.85;">CRYO-GRID</span></button>
-            <button type="button" class="world-btn" data-world="2-2">2-2<br><span style="font-size:8.5px; opacity:0.85;">CONDUIT</span></button>
-            <button type="button" class="world-btn" data-world="2-3">2-3<br><span style="font-size:8.5px; opacity:0.85;">GLACIER</span></button>
-            <button type="button" class="world-btn world-btn-boss" data-world="2-4">2-4 BOSS<br><span style="font-size:8.5px; opacity:0.9;">REACTOR</span></button>
+            <button type="button" class="world-btn" data-world="2-1">2-1<br><span style="font-size:8.5px; opacity:0.85;">CRYO-TUNNEL</span></button>
+            <button type="button" class="world-btn" data-world="2-2">2-2<br><span style="font-size:8.5px; opacity:0.85;">CHASM</span></button>
+            <button type="button" class="world-btn" data-world="2-3">2-3<br><span style="font-size:8.5px; opacity:0.85;">FROST-SPIRE</span></button>
+            <button type="button" class="world-btn world-btn-boss" data-world="2-4">2-4 BOSS<br><span style="font-size:8.5px; opacity:0.9;">CITADEL</span></button>
           </div>
         </div>
 
@@ -634,10 +632,10 @@
             <span style="color: #ffd700;">FINAL CAMPAIGN</span>
           </div>
           <div class="stage-row-grid">
-            <button type="button" class="world-btn" data-world="3-1">3-1<br><span style="font-size:8.5px; opacity:0.85;">FOUNDRY</span></button>
-            <button type="button" class="world-btn" data-world="3-2">3-2<br><span style="font-size:8.5px; opacity:0.85;">ORBITAL</span></button>
-            <button type="button" class="world-btn" data-world="3-3">3-3<br><span style="font-size:8.5px; opacity:0.85;">GAUNTLET</span></button>
-            <button type="button" class="world-btn world-btn-boss" data-world="3-4">3-4 BOSS<br><span style="font-size:8.5px; opacity:0.95;">APEX THRONE</span></button>
+            <button type="button" class="world-btn" data-world="3-1">3-1<br><span style="font-size:8.5px; opacity:0.85;">SOLAR ENTRY</span></button>
+            <button type="button" class="world-btn" data-world="3-2">3-2<br><span style="font-size:8.5px; opacity:0.85;">MAGMA</span></button>
+            <button type="button" class="world-btn" data-world="3-3">3-3<br><span style="font-size:8.5px; opacity:0.85;">ORBITAL</span></button>
+            <button type="button" class="world-btn world-btn-boss" data-world="3-4">3-4 BOSS<br><span style="font-size:8.5px; opacity:0.95;">NEXUS</span></button>
           </div>
         </div>
 
@@ -668,7 +666,7 @@
           <strong style="color: #00f3ff;">MOVE &amp; JUMP:</strong>
           <span class="kbd-tag">A / D</span> or <span class="kbd-tag">← / →</span> Move &bull;
           <span class="kbd-tag">SPACE / W / ↑</span> Variable Jump &bull;
-          <span class="kbd-tag">S / ↓</span> Enter Secret Warp Pipes
+          <span class="kbd-tag">S / ↓</span> Enter / Exit Secret Warp Pipes (<span class="kbd-tag">→</span> also exits Vault Pipe)
         </div>
         <div style="margin-top: 3px;">
           <strong style="color: #ffd700;">SPRINT &amp; FIRE:</strong>
@@ -911,7 +909,7 @@
         },
         '1-4': {
           worldName: 'WORLD 1: CYBER METROPOLIS',
-          title: 'WORLD 1-4: CYBER CITADEL (BOSS)',
+          title: 'WORLD 1-4: APEX FORTRESS (BOSS)',
           diff: '⭐⭐⭐⭐',
           theme: 'city_boss',
           isBoss: true,
@@ -921,69 +919,69 @@
         // WORLD 2: SUB-ZERO DATA CAVERN
         '2-1': {
           worldName: 'WORLD 2: SUB-ZERO DATA CAVERN',
-          title: 'WORLD 2-1: CRYO-GRID TUNNELS',
+          title: 'WORLD 2-1: CRYO-DATA TUNNEL',
           diff: '⭐⭐⭐',
           theme: 'cryo',
           isBoss: false,
-          desc: 'Subterranean cyber cavern with ceiling circuit blocks, Byte-Goombas, Spike-Bots, and a secret Cryo Coin Vault warp pipe!'
+          desc: 'Subterranean cyber cavern with ice-blue circuit blocks, Byte-Goombas, Shell-Koopas, Spike-Bots, and a secret Cryo Coin Vault warp pipe!'
         },
         '2-2': {
           worldName: 'WORLD 2: SUB-ZERO DATA CAVERN',
-          title: 'WORLD 2-2: QUANTUM CONDUIT',
+          title: 'WORLD 2-2: GLACIAL CHASM',
           diff: '⭐⭐⭐',
           theme: 'cryo',
           isBoss: false,
-          desc: 'Chasm crossings with dual moving hover-platforms, mystery power-up chains, and Hover-Paratroopas.'
+          desc: 'Chasm crossings with dual moving hover-lifts, pipe-chompers, mystery power-up chains, and Spike-Bots.'
         },
         '2-3': {
           worldName: 'WORLD 2: SUB-ZERO DATA CAVERN',
-          title: 'WORLD 2-3: GLACIER SERVER SPIRE',
+          title: 'WORLD 2-3: FROST-SPIRE ARRAY',
           diff: '⭐⭐⭐⭐',
           theme: 'cryo',
           isBoss: false,
-          desc: 'High-altitude frozen data-towers with laser bridges, timed cryo-vents, and shell-combo lanes.'
+          desc: 'High-altitude frozen data-towers with multi-tier vertical sky-bridges, Hover-Paratroopas, and a Hyper Star run.'
         },
         '2-4': {
           worldName: 'WORLD 2: SUB-ZERO DATA CAVERN',
-          title: 'WORLD 2-4: CRYO CORE REACTOR (BOSS)',
+          title: 'WORLD 2-4: CRYO-CORE CITADEL (BOSS)',
           diff: '⭐⭐⭐⭐',
           theme: 'cryo_boss',
           isBoss: true,
-          desc: 'BOSS STAGE: Breach the sub-zero fortress and defeat CRYO-HYDRA MK-II (7 HP) with twin cryo-plasma spread blasts and fast leaps, or hit the Reactor Override Axe Switch!'
+          desc: 'BOSS STAGE: Breach the sub-zero fortress and defeat CRYO-HYDRA MK-II (7 HP) with twin cryo-plasma spread blasts and jump slams, or hit the Bridge Axe Switch!'
         },
 
         // WORLD 3: SOLAR FORGE & APEX NEXUS
         '3-1': {
           worldName: 'WORLD 3: SOLAR FORGE & APEX NEXUS',
-          title: 'WORLD 3-1: MAGMA CIRCUIT FOUNDRY',
+          title: 'WORLD 3-1: SOLAR FORGE ENTRY',
           diff: '⭐⭐⭐⭐',
           theme: 'solar',
           isBoss: false,
-          desc: 'High-intensity neon foundry with timed plasma vents, fast Shell-Koopas, Spike-Bots, and Hyper Star dash runs.'
+          desc: 'High-intensity neon foundry with timed laser vents, fast Shell-Koopas, Spike-Bots, and a secret Solar Coin Vault warp pipe!'
         },
         '3-2': {
           worldName: 'WORLD 3: SOLAR FORGE & APEX NEXUS',
-          title: 'WORLD 3-2: ORBITAL ELEVATOR',
+          title: 'WORLD 3-2: MAGMA CIRCUIT',
           diff: '⭐⭐⭐⭐⭐',
           theme: 'solar',
           isBoss: false,
-          desc: 'Sky-high orbital lift gauntlet with alternating moving platforms, aerial Paratroopa squadrons, and upper secret blocks.'
+          desc: 'Fast moving hover platforms, dense timed laser vent gauntlets, and Hover-Paratroopa squadrons.'
         },
         '3-3': {
           worldName: 'WORLD 3: SOLAR FORGE & APEX NEXUS',
-          title: 'WORLD 3-3: OMEGA GAUNTLET',
+          title: 'WORLD 3-3: ORBITAL ELEVATOR',
           diff: '⭐⭐⭐⭐⭐',
           theme: 'solar',
           isBoss: false,
-          desc: 'Elite final approach combining hover-lifts, timed laser vents, mystery power-up caches, and dense enemy patrols.'
+          desc: 'High-altitude sky-grid platforms, shell-koopa combo lanes, and a Hyper Star overdrive sprint.'
         },
         '3-4': {
           worldName: 'WORLD 3: SOLAR FORGE & APEX NEXUS',
-          title: 'WORLD 3-4: APEX THRONE (FINAL BOSS)',
+          title: 'WORLD 3-4: OVERLORD NEXUS (FINAL BOSS)',
           diff: '👑 FINAL BOSS',
           theme: 'solar_boss',
           isBoss: true,
-          desc: 'FINAL BOSS STAGE: Storm the throne corridor and defeat OVERLORD OMEGA-X (10 HP, multi-orb plasma volleys & enraged overdrive below 50% HP) or trigger the Final Overload Axe Switch!'
+          desc: 'FINAL BOSS STAGE: Storm the throne corridor and defeat OVERLORD OMEGA-X (10 HP, 3-orb plasma volleys & enraged overdrive below 50% HP) or trigger the Bridge Axe Switch!'
         },
 
         // ENDLESS
@@ -1533,7 +1531,6 @@
           addBlock(12, 8, 'mystery', 'coin');
           spawnEnemyEntity('spike', 16, floorGy, 1.1);
 
-          // Dual moving hover-lifts across Cryo Chasm #1
           movingPlatforms.push({
             x: 24 * TILE, y: 10 * TILE, w: TILE * 3, h: 16,
             vx: 115, vy: 0, minX: 23 * TILE, maxX: 30 * TILE, minY: 10 * TILE, maxY: 10 * TILE
@@ -1550,7 +1547,6 @@
           spawnEnemyEntity('koopa', 53, floorGy, 1.15);
           spawnEnemyEntity('paratroopa', 58, 7, 1.1);
 
-          // Triple suspended laser bridges & hover lift over Chasm #2
           for (let gx = 65; gx <= 70; gx++) addBlock(gx, 9, 'bridge');
           spawnEnemyEntity('paratroopa', 68, 6, 1.15);
           movingPlatforms.push({
@@ -1570,7 +1566,6 @@
           addBlock(8, 8, 'mystery', 'powerup');
           addPipe(13, 9, 3, { chomper: true });
 
-          // Glacier Server Towers (high-altitude bridge tiers)
           for (let gx = 21; gx <= 31; gx++) addBlock(gx, 9, 'bridge');
           laserVents.push({ x: 26 * TILE + 12, y: 9 * TILE, h: 3.5 * TILE, period: 2.5, offset: 0 });
           spawnEnemyEntity('koopa', 29, 9, 1.15);
@@ -1678,7 +1673,6 @@
           addBlock(8, 8, 'mystery', 'powerup');
           spawnEnemyEntity('spike', 13, floorGy, 1.2);
 
-          // Orbital Elevator Series
           movingPlatforms.push({
             x: 20 * TILE, y: 10 * TILE, w: TILE * 3, h: 16,
             vx: 0, vy: -125, minX: 20 * TILE, maxX: 20 * TILE, minY: 5 * TILE, maxY: 11 * TILE
@@ -1763,7 +1757,6 @@
           spawnEnemyEntity('spike', 68, floorGy, 1.25);
           addCheckpoint(73, floorGy);
 
-          // Grand Apex Throne Boss Arena Bridge
           for (let gx = 77; gx <= 99; gx++) addBlock(gx, 11, 'bridge');
           addGroundSpan(100, 116, floorGy, 3);
 
@@ -1796,67 +1789,111 @@
         }
       }
 
-      function enterSecretCoinVault() {
+      // =========================================================================
+      // 6. SECRET COIN VAULT ROOM ISOLATION & EXIT PIPE WARP SYSTEM
+      // =========================================================================
+      function enterSecretCoinVault(entrancePipe) {
         sfx.pipe();
         player.inSecretRoom = true;
-        player.savedMainX = player.x;
-        player.savedMainY = player.y;
 
+        // Save the exact top-center coordinate of the main-world entrance pipe
+        if (entrancePipe) {
+          player.savedMainX = entrancePipe.x + (entrancePipe.w - player.w) * 0.5;
+          player.savedMainY = entrancePipe.y;
+        } else {
+          player.savedMainX = player.x;
+          player.savedMainY = player.y;
+        }
+
+        // Save ALL main-level entity arrays for full room isolation
         player._savedTiles = tiles;
-        player._savedEnemies = enemies;
+        player._savedMovingPlatforms = movingPlatforms;
         player._savedPipes = pipes;
+        player._savedEnemies = enemies;
         player._savedItems = items;
+        player._savedLaserVents = laserVents;
+        player._savedCheckpoints = checkpoints;
+        player._savedGoalFlag = goalFlag;
+        player._savedBoss = boss;
 
+        // Clear all arrays cleanly so nothing from World 1-1/2-1/3-1 bleeds into the vault
         tiles = [];
-        enemies = [];
+        movingPlatforms = [];
         pipes = [];
+        enemies = [];
         items = [];
         fireballs = [];
+        laserVents = [];
+        checkpoints = [];
+        goalFlag = null;
+        boss = null;
 
+        // Build enclosed Secret Coin Vault room (gx=0..24, floor gy=12, ceiling gy=1)
         const floorGy = 12;
         addGroundSpan(0, 24, floorGy, 3);
         for (let gy = 0; gy < floorGy; gy++) {
           addBlock(0, gy, 'hard');
           addBlock(24, gy, 'hard');
         }
-        for (let gx = 1; gx <= 23; gx++) addBlock(gx, 1, 'hard');
+        for (let gx = 1; gx <= 23; gx++) {
+          addBlock(gx, 1, 'hard');
+        }
 
+        // Double rows of bonus coins + Mystery Star / 1-UP block
         for (let gx = 5; gx <= 17; gx++) {
-          items.push({ x: gx * TILE + 11, y: 8 * TILE, vx: 0, vy: 0, w: 20, h: 24, type: 'static_coin', emergeY: 0, targetY: 0 });
-          items.push({ x: gx * TILE + 11, y: 5 * TILE, vx: 0, vy: 0, w: 20, h: 24, type: 'static_coin', emergeY: 0, targetY: 0 });
+          items.push({ x: gx * TILE + 11, y: 8 * TILE, vx: 0, vy: 0, w: 20, h: 24, type: 'static_coin' });
+          items.push({ x: gx * TILE + 11, y: 5 * TILE, vx: 0, vy: 0, w: 20, h: 24, type: 'static_coin' });
         }
         addBlock(11, 9, 'mystery', 'star');
+        addBlock(14, 9, 'mystery', 'oneup');
+
+        // Exit Pipe at gx=21, topGy=10, height=2
         addPipe(21, 10, 2, { exitPipe: true });
 
         player.x = 2.5 * TILE;
         player.y = 9 * TILE;
         player.vx = 0;
         player.vy = 0;
+        cameraX = 0;
         lastSafePos = { x: player.x, y: player.y, inSubRoom: true };
-        showBanner('SECRET BONUS ROOM', 'NEON COIN VAULT DISCOVERED!');
+        showBanner('SECRET BONUS ROOM', 'NEON COIN VAULT • PRESS ▼ OR ▶ AT EXIT PIPE');
       }
 
       function exitSecretCoinVault() {
         sfx.pipe();
         player.inSecretRoom = false;
+
+        // Restore all saved main-level arrays
         tiles = player._savedTiles || [];
-        enemies = player._savedEnemies || [];
+        movingPlatforms = player._savedMovingPlatforms || [];
         pipes = player._savedPipes || [];
+        enemies = player._savedEnemies || [];
         items = player._savedItems || [];
+        laserVents = player._savedLaserVents || [];
+        checkpoints = player._savedCheckpoints || [];
+        goalFlag = player._savedGoalFlag || null;
+        boss = player._savedBoss || null;
         fireballs = [];
 
-        player.x = player.savedMainX + TILE * 2.5;
-        player.y = player.savedMainY - TILE * 1.5;
+        // Pop player safely out of the top of the main-world entrance pipe
+        player.x = player.savedMainX;
+        player.y = player.savedMainY - player.h - 4;
         player.vx = 0;
-        player.vy = -120;
+        player.vy = -200;
+        player.onGround = false;
+        player.invulnTimer = 1.5;
+
         lastSafePos = { x: player.x, y: player.y, inSubRoom: false };
+        cameraX = Math.max(0, player.x - viewW * 0.34);
+
+        spawnBurstParticles(player.x + player.w * 0.5, player.y + player.h, '#00ff88', 16);
         const def = WORLD_DEFS[selectedWorld] || WORLD_DEFS['1-1'];
         showBanner('WARP COMPLETE', 'RETURNED TO ' + def.title);
       }
 
       function respawnAtDeathLocation() {
         if (lastSafePos.inSubRoom && !player.inSecretRoom) {
-          enterSecretCoinVault();
+          enterSecretCoinVault(null);
         } else if (!lastSafePos.inSubRoom && player.inSecretRoom) {
           exitSecretCoinVault();
         }
@@ -1879,7 +1916,7 @@
           const e = enemies[i];
           if (!e.alive) continue;
           const dx = (e.x + e.w * 0.5) - (player.x + player.w * 0.5);
-          const dy = (e.y + e.h * 0.5) - (player.y + player.h * 0.5);
+          const dy = (e.y + e.h.toString() * 0.5) - (player.y + player.h * 0.5);
           if (Math.hypot(dx, dy) < 150) {
             const pushDir = dx >= 0 ? 1 : -1;
             e.x += pushDir * 140;
@@ -2232,21 +2269,38 @@
             activeCheckpoint = { world: selectedWorld, x: cp.x, y: cp.y };
             sfx.powerupSpawn();
             spawnBurstParticles(cp.x + 9, cp.y + 20, '#00f3ff', 14);
-            showBanner('CHECKPOINT SYNCED', 'RESPAWN NODE LOCKED');
+            showBanner('CHECKPOINT SYNCED', 'RESPAWN POINT LOCKED');
           }
         }
 
+        // Warp Pipe Entry & Exit Check (Supports both Down on top AND Right into side)
         for (let i = 0; i < pipes.length; i++) {
           const p = pipes[i];
+
+          // Enter Secret Coin Vault when pressing Down on top of a secret entrance pipe
           if (p.isSecretEntrance && moveDown && player.onGround) {
-            if (player.x + player.w > p.x + 10 && player.x < p.x + p.w - 10 &&
-                Math.abs((player.y + player.h) - p.y) < 8) {
-              enterSecretCoinVault();
+            if (player.x + player.w > p.x + 8 && player.x < p.x + p.w - 8 &&
+                Math.abs((player.y + player.h) - p.y) <= 10) {
+              enterSecretCoinVault(p);
               return;
             }
           }
-          if (p.isExitPipe && moveRight && player.onGround) {
-            if (Math.abs((player.x + player.w) - p.x) < 10 && player.y + player.h > p.y) {
+
+          // Exit Secret Coin Vault:
+          // 1) Pressing Down while standing on top of the Exit Pipe
+          // 2) Pushing Right against the left side of the Exit Pipe (grounded OR airborne!)
+          if (p.isExitPipe) {
+            const onTopOfExitPipe = player.onGround &&
+              player.x + player.w > p.x + 6 &&
+              player.x < p.x + p.w - 6 &&
+              Math.abs((player.y + player.h) - p.y) <= 10;
+
+            const touchingLeftSideOfExitPipe =
+              Math.abs((player.x + player.w) - p.x) <= 14 &&
+              (player.y + player.h) > p.y + 4 &&
+              player.y < (p.y + p.h);
+
+            if ((moveDown && onTopOfExitPipe) || (moveRight && (touchingLeftSideOfExitPipe || onTopOfExitPipe))) {
               exitSecretCoinVault();
               return;
             }
@@ -2699,7 +2753,6 @@
       function updateBoss(dt) {
         if (boss.hurtTimer > 0) boss.hurtTimer = Math.max(0, boss.hurtTimer - dt);
 
-        // Enraged Overdrive mode for Overlord Omega-X (3-4) below 50% HP
         const isEnraged = (selectedWorld === '3-4' && boss.hp <= boss.maxHp * 0.5);
         const speedMult = isEnraged ? 1.38 : 1.0;
 
@@ -2745,7 +2798,6 @@
               x: orbX, y: orbBaseY + 26, vx: dir * 350, vy: 35, r: 10, isEnemy: true, life: 3.0
             });
           } else {
-            // 3-orb multi-volley for Overlord Omega-X
             const vyAngles = [-85, 0, 75];
             for (let k = 0; k < 3; k++) {
               fireballs.push({
@@ -2842,7 +2894,6 @@
         const def = WORLD_DEFS[selectedWorld] || WORLD_DEFS['1-1'];
         const theme = player.inSecretRoom ? 'underground' : def.theme;
 
-        // 1. World-Specific Sky & Cavern Gradients
         const bgGrad = ctx.createLinearGradient(0, 0, 0, viewH);
         let tileFill = '#081229';
         let tileStroke = '#00f3ff';
@@ -2868,7 +2919,6 @@
           tileStroke = '#ff0055';
           skylineStroke = 'rgba(255, 215, 0, 0.28)';
         } else {
-          // World 1 Cyber Metropolis
           bgGrad.addColorStop(0, '#030512');
           bgGrad.addColorStop(0.55, '#0b102d');
           bgGrad.addColorStop(1, '#1a0933');
@@ -2879,7 +2929,6 @@
         ctx.fillStyle = bgGrad;
         ctx.fillRect(0, 0, viewW, viewH);
 
-        // 2. Parallax Synthwave Sun / Cryo Core & City Skyline
         if (theme !== 'underground') {
           const sunX = viewW * 0.72 - (cameraX * 0.04) % 300;
           const sunY = viewH * 0.34;
@@ -2927,7 +2976,6 @@
           }
         }
 
-        // Apply Camera Transform + Screen Shake
         ctx.save();
         let sx = 0, sy = 0;
         if (shakeTimer > 0) {
@@ -2936,7 +2984,6 @@
         }
         ctx.translate(-Math.floor(cameraX + sx), -Math.floor(cameraY + sy));
 
-        // 3. Draw Tiles
         for (let i = 0; i < tiles.length; i++) {
           const t = tiles[i];
           if (t.x + t.w < cameraX - 60 || t.x > cameraX + viewW + 60) continue;
@@ -2990,7 +3037,6 @@
           }
         }
 
-        // 4. Draw Moving Hover Platforms
         for (let i = 0; i < movingPlatforms.length; i++) {
           const mp = movingPlatforms[i];
           ctx.fillStyle = '#071a2e';
@@ -3003,7 +3049,6 @@
           ctx.fillRect(mp.x + mp.w - 28, mp.y + mp.h, 16, 5);
         }
 
-        // 5. Draw Warp Pipes & Pipe-Chompers
         for (let i = 0; i < pipes.length; i++) {
           const p = pipes[i];
           if (p.hasChomper && p.chomperOffset > 2) {
@@ -3020,9 +3065,10 @@
             ctx.stroke();
           }
 
-          ctx.fillStyle = p.isSecretEntrance ? '#063322' : '#05281c';
+          const isSpecialPipe = p.isSecretEntrance || p.isExitPipe;
+          ctx.fillStyle = isSpecialPipe ? '#063322' : '#05281c';
           ctx.fillRect(p.x + 4, p.y + 18, p.w - 8, p.h - 18);
-          ctx.strokeStyle = p.isSecretEntrance ? '#ffd700' : '#00ff88';
+          ctx.strokeStyle = isSpecialPipe ? '#ffd700' : '#00ff88';
           ctx.lineWidth = 2.5;
           ctx.strokeRect(p.x + 4, p.y + 18, p.w - 8, p.h - 18);
 
@@ -3035,10 +3081,14 @@
             ctx.font = '900 10px system-ui, sans-serif';
             ctx.textAlign = 'center';
             ctx.fillText('▼ VAULT', p.x + p.w * 0.5, p.y - 6);
+          } else if (p.isExitPipe) {
+            ctx.fillStyle = '#00ff88';
+            ctx.font = '900 11px system-ui, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('▼ / ▶ EXIT', p.x + p.w * 0.5, p.y - 7);
           }
         }
 
-        // 6. Draw Checkpoints
         for (let i = 0; i < checkpoints.length; i++) {
           const cp = checkpoints[i];
           ctx.strokeStyle = cp.activated ? '#00ff88' : '#64748b';
@@ -3054,7 +3104,6 @@
           ctx.fill();
         }
 
-        // 7. Draw Timed Laser Vents
         for (let i = 0; i < laserVents.length; i++) {
           const lv = laserVents[i];
           ctx.fillStyle = '#1e293b';
@@ -3067,7 +3116,6 @@
           }
         }
 
-        // 8. Draw Goal Flagpole Spire
         if (goalFlag) {
           ctx.strokeStyle = '#00f3ff';
           ctx.lineWidth = 4;
@@ -3090,7 +3138,6 @@
           ctx.fill();
         }
 
-        // 9. Draw Collectible Power-Ups & Coins
         for (let i = 0; i < items.length; i++) {
           const it = items[i];
           if (it.type === 'static_coin') {
@@ -3130,7 +3177,6 @@
           }
         }
 
-        // 10. Draw Enemies
         for (let i = 0; i < enemies.length; i++) {
           const e = enemies[i];
           if (!e.alive && e.flatTimer <= 0) continue;
@@ -3190,7 +3236,6 @@
           }
         }
 
-        // 11. Draw Active World Boss + Bridge Axe Switch
         if (boss && !boss.defeated) {
           ctx.fillStyle = '#ffd700';
           ctx.fillRect(boss.axeX + 10, boss.axeY + 14, 6, 22);
@@ -3209,17 +3254,14 @@
           ctx.lineWidth = 3;
           ctx.strokeRect(boss.x + 8, boss.y + 16, boss.w - 16, boss.h - 18);
 
-          // Cyber-Shell / Core Reactor Pack
           ctx.fillStyle = boss.accentColor;
           ctx.fillRect(boss.x + boss.w - 18, boss.y + 20, 14, boss.h - 32);
 
-          // Boss Head & Visor
           ctx.fillStyle = boss.primaryColor;
           ctx.fillRect(boss.x, boss.y + 6, 32, 28);
           ctx.fillStyle = '#ffffff';
           ctx.fillRect(boss.x + 4, boss.y + 13, 14, 6);
 
-          // Crown / Horns for Final Boss Overlord Omega-X (3-4)
           if (selectedWorld === '3-4') {
             ctx.fillStyle = '#ffd700';
             ctx.beginPath();
@@ -3233,7 +3275,6 @@
           }
         }
 
-        // 12. Draw Bouncing Plasma Fireballs
         for (let i = 0; i < fireballs.length; i++) {
           const fb = fireballs[i];
           ctx.save();
@@ -3247,7 +3288,6 @@
           ctx.restore();
         }
 
-        // 13. Draw Player Cyber-Runner + 2.5s Spawn Shield Aura
         if (player.invulnTimer > 0) {
           const pulseR = 26 + Math.sin(performance.now() * 0.025) * 4;
           ctx.save();
@@ -3296,7 +3336,6 @@
           ctx.fillRect(player.x + 15 - stride, player.y + player.h - 6, 8, 6);
         }
 
-        // 14. Draw Particles & Floating Score Popups
         for (let i = 0; i < particles.length; i++) {
           const pt = particles[i];
           ctx.save();
